@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     parameters {
-        string(name: 'DOCKERHUB_NAMESPACE', defaultValue: 'AHISHAKIYE_26RP02344_EXAM', description: 'Docker Hub username')
+        string(name: 'DOCKERHUB_NAMESPACE', defaultValue: 'ahishakiye1', description: 'Docker Hub username')
     }
 
     environment {
