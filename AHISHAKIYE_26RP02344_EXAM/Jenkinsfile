@@ -2,11 +2,11 @@ pipeline {
     agent any
 
     parameters {
-        string(name: 'DOCKERHUB_NAMESPACE', defaultValue: 'muneza123', description: 'Docker Hub username')
+        string(name: 'DOCKERHUB_NAMESPACE', defaultValue: 'AHISHAKIYE_26RP02344_EXAM', description: 'Docker Hub username')
     }
 
     environment {
-        IMAGE = "${params.DOCKERHUB_NAMESPACE}/munezero-2026"
+        IMAGE = "${params.DOCKERHUB_NAMESPACE}/ahishakiye_26rp02344_exam"
         TAG   = "${env.BUILD_NUMBER}"
     }
 
